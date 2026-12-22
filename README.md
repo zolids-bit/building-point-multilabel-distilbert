@@ -1,9 +1,10 @@
-# Auto tagging and labelling of building points
+# Multi-Label Building Point Tagging with DistilBERT
 
-Building management system (BMS) point names often encode what a point measures
-or controls, but their tags are incomplete or inconsistent. This project
-explores predicting multiple Haystack-style tags from a point name so points
-can eventually be found and grouped by tag in SkySpark.
+This PyTorch pipeline predicts building management system (BMS) point tags for
+use in SkySpark. Point names often encode what a point measures or controls,
+but their tags are incomplete or inconsistent. This project explores
+predicting multiple Haystack-style tags from a point name so points can
+eventually be found and grouped by tag in SkySpark.
 
 ## Workflow
 
