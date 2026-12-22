@@ -1,0 +1,3 @@
+id,haystackCur,equipRef,navName,labels,archtype
+@p:demo:r:11111111-11111111,BAS.AHU1.RETURN_AIR_TEMP,@p:demo:r:aaaaaaaa-aaaaaaaa Demo AHU 1,RETURN_AIR_TEMP,"air, return, sensor, temp",rat
+@p:demo:r:22222222-22222222,BAS.METER1.ACTIVE_POWER,@p:demo:r:bbbbbbbb-bbbbbbbb Demo Meter 1,ACTIVE_POWER,"ac, active, elec, power, sensor, total",elecPower

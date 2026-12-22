@@ -1,0 +1,21 @@
+# Local model artifacts and source exports are retained outside the public repo.
+*.bin
+*.pt
+*.safetensors
+*.wandb
+*.csv
+*.xlsx
+*.xls
+!examples/*.csv
+Training the model/Dataset Preparation (sites)/
+Training the model/Training_ML_Model.ipynb
+Inferencing on the model/api/
+
+# Generated files and notebook caches.
+Inferencing on the model/exports/
+**/.ipynb_checkpoints/
+**/__pycache__/
+*.pyc
+
+# The original slide contains a real building point path.
+Auto_Tagging_Architecture_Updated.png
